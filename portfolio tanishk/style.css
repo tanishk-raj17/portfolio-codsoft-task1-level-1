@@ -1,0 +1,102 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: #004aad;
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+}
+
+header p {
+    font-size: 1.1rem;
+    margin-top: 5px;
+}
+
+/* SECTIONS */
+section {
+    width: 80%;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #004aad;
+    margin-bottom: 15px;
+}
+
+/* ABOUT IMAGE */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 15px auto;
+    object-fit: cover;
+}
+
+/* SKILLS */
+#skills ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+#skills li {
+    background: #004aad;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+/* PROJECT CARDS */
+.project-card {
+    margin-bottom: 25px;
+    padding: 15px;
+    border-left: 5px solid #004aad;
+    background: #eef3ff;
+    border-radius: 8px;
+}
+
+.project-card a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: white;
+    background: #004aad;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+/* RESUME BUTTON */
+.btn {
+    text-decoration: none;
+    background: #004aad;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #004aad;
+    color: white;
+    margin-top: 40px;
+}
